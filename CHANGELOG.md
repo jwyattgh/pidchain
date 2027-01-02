@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.4](https://github.com/jwyattgh/pidchain/compare/v0.2.3...v0.2.4) (2027-01-02)
+
+
+### Dependencies
+
+* bump golang.org/x/sys from 0.50.0 to 0.51.0 ([#60](https://github.com/jwyattgh/pidchain/issues/60)) ([729da10](https://github.com/jwyattgh/pidchain/commit/729da10b597b4849f411bc6ef3eec9a49af359ef))
+* bump golang.org/x/text from 0.17.0 to 0.39.0 ([#59](https://github.com/jwyattgh/pidchain/issues/59)) ([114cecd](https://github.com/jwyattgh/pidchain/commit/114cecda067e5c8dd41424fdc5188f6ffa6c6efe))
+
 ## [0.2.3](https://github.com/jwyattgh/pidchain/compare/v0.2.2...v0.2.3) (2026-12-28)
 
 
